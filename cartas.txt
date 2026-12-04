@@ -1,0 +1,11 @@
+SV001;Charizard ex;Obsidiana em Chamas;0;2;180.00;Near Mint
+SV002;Pikachu;Escarlate e Violeta;0;12;3.50;Mint
+SV003;Gardevoir ex;Escarlate e Violeta;0;3;45.90;Near Mint
+SV004;Energia de Fogo Basica;Escarlate e Violeta;1;40;0.50;Mint
+SV005;Energia Dupla Turbo;Estrelas Radiantes;1;6;12.00;Jogada
+SV006;Pokebola;Escarlate e Violeta;2;25;1.20;Jogada
+SV007;Bolsa de Pesquisa Profissional;Evolucoes em Paldea;3;8;8.90;Near Mint
+SV008;Pedido da Chefe;Evolucoes em Paldea;3;4;22.50;Mint
+SV009;Mesa da Academia;Tempo Paradoxal;4;2;65.00;Mint
+SV010;Estadio Artazon;Evolucoes em Paldea;4;5;6.80;Danificada
+7;dds;4;4;4;4.00;4
